@@ -1,0 +1,13 @@
+# Visual Studio ve derleme çıktıları
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Çalışma zamanında otomatik oluşan dosyalar
+oyun.db
+oyun.db-shm
+oyun.db-wal
+olaylar.txt
+*.csv
